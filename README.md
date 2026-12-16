@@ -1,6 +1,6 @@
 # Huzaifa Bashir (@huzaifabashir03)
 
-### Full Stack Engineer & AI Developer · Founder at [Huzaifa Bashir Web & AI Stack](https://huzaifa-bashir.vercel.app/)
+### Full Stack Engineer & AI Developer · [Portfolio](https://huzaifa-bashir.vercel.app/)
 Based in Phalia, Punjab, Pakistan · Working worldwide
 
 Building scalable SaaS products, APIs, and AI-powered web applications.
